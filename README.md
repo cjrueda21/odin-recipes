@@ -1,2 +1,3 @@
 # odin-recipes
 pagina html para practicar los conocimientos adquiridos
+Este proyecto constará de una serie de recetas colombianas donde se pondrá en practica los conocimientos aprendidos de HTML del proyecto Odín. El sitio web constará de una página principal donde se encuentran las recetas. Al ingresar en cada receta se podrá ver la foto del plato, los ingredientes usados y la guía de preparación. De igual forma cada pagina de receta tendrá un boton para volver a la pagina principal.
